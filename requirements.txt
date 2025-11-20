@@ -1,0 +1,6 @@
+load_dotenv
+ipykernel
+langchain_groq
+langchain_core
+langchain_community
+streamlit
